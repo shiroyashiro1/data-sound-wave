@@ -21,7 +21,8 @@
 
 ## Структура проекта
 
-```
+```md
+
 src/
 ├── pages/              # Страницы (Index, Catalog, ProductPage, Admin, NotFound)
 ├── components/
